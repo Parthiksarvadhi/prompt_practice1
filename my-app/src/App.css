@@ -1,0 +1,191 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 15px 40px;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+.menu-item {
+  position: relative;
+  cursor: pointer;
+}
+
+.dropdown {
+  position: absolute;
+  top: 40px;
+  background: white;
+  color: black;
+  display: none;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.menu-item:hover .dropdown {
+  display: flex;
+}
+
+.contact {
+  margin-left: 20px;
+}
+
+.search-area svg {
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.search-bar {
+  background: #111;
+  color: white;
+  overflow: hidden;
+}
+
+.search-input {
+  display: flex;
+  align-items: center;
+  padding: 30px;
+  gap: 10px;
+}
+
+.search-input input {
+  flex: 1;
+  padding: 12px;
+}
+
+.carousel {
+  position: relative;
+  height: 80vh;
+  color: white;
+  overflow: hidden;
+}
+
+.glass-bg {
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(20px);
+  background-size: cover;
+  background-position: center;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.left {
+  left: 40px;
+}
+.right {
+  right: 40px;
+}
+
+.slide-content {
+  position: absolute;
+  bottom: 120px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.pagination {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: white;
+  opacity: 0.4;
+  border-radius: 50%;
+}
+
+.dot.active {
+  opacity: 1;
+}
+
+.progress {
+  position: absolute;
+  bottom: 70px;
+  left: 50%;
+  width: 200px;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateX(-50%);
+}
+
+.bar {
+  height: 100%;
+  background: white;
+  animation: progress 3s linear;
+}
+
+@keyframes progress {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.pause {
+  position: absolute;
+  bottom: 100px;
+  right: 50px;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.info {
+  background: white;
+  padding: 60px;
+  display: flex;
+  gap: 20px;
+}
+
+.info-box {
+  background: #eee;
+  padding: 30px;
+  flex: 1;
+}
+
+.lang span {
+  cursor: pointer;
+}
+
+.lang .active {
+  font-weight: bold;
+}
